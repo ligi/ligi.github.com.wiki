@@ -36,6 +36,10 @@ http://www.loudspeakerdatabase.com/Simulators/ClosedBox#tenv=22/phPa=1000/eg=2.8
 wondom dsp
 
 
+## ctrl
+
+face plate 295 x 352
+
 ## power
 
 liontron 80Ah 12.8V
