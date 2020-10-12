@@ -7,29 +7,31 @@
  8'' mid Eighteensound 8NMB420 4 Ohm
 
 ### tweeter
- Eighteensound XT 120 + Eighteensound HD1050 1'' 
+ Eighteensound HD1050 1'' 
 
 ## Amps
 
 ### sub
 
-GZCA 5.0SPL - M2
+ GZCA 5.0SPL - M2
 
 ### mid
 
-Sinuslive SL-A4100D
+ Sinuslive SL-A4100D
 
 ### tweeter
 
-Sure AA-AB32178
+ Sure AA-AB32178
 
 
-## Boxes
+## Enclosures
 
 ### sub
 ### mid
 http://www.loudspeakerdatabase.com/Simulators/ClosedBox#tenv=22/phPa=1000/eg=2.83/rg=0/brand=18Sound/ref=8NMB420/re=5/le=0.35/bl=10/rms=1.4/cms=480.7/mms=14.9/sd=220/pmax=400/xmax=5.75/tvc=22/ly=250/lx=250/lz=200/dx=125/dy=125/wt=20/lmz=50/lmrf=20000/vr=0.0/nm_max=14/tbox=22
 
+### tweet
+Eighteensound XT 120 
 
 ## crossover / preamp 
 
@@ -43,6 +45,10 @@ face plate 295 x 352
 ## power
 
 liontron 80Ah 12.8V
+
+## weights
+
+https://ethercalc.net/30dnmxfbkh92
 
 ## links
 
