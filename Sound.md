@@ -50,6 +50,20 @@ liontron 80Ah 12.8V
 
 https://ethercalc.net/30dnmxfbkh92
 
+## pics
+
+* https://twitter.com/mr_ligi/status/1317496886522150916
+* https://twitter.com/mr_ligi/status/1317466559082844162
+* https://twitter.com/mr_ligi/status/1317469281727188995
+* https://twitter.com/mr_ligi/status/1314942513455730688
+* https://twitter.com/mr_ligi/status/1312494259191181312
+* https://twitter.com/mr_ligi/status/1309276868282142724
+* https://twitter.com/mr_ligi/status/1309206183585218560
+* https://twitter.com/mr_ligi/status/1309140899163709447
+* https://twitter.com/mr_ligi/status/1309109435005108225
+* https://twitter.com/mr_ligi/status/1309039599914713088
+* https://twitter.com/mr_ligi/status/1308865605429329920
+
 ## links
 
 * https://freespeakerplans.com/kunena/44-roots-culture/21478-modified-mini-scooper-18-on-a-bike
