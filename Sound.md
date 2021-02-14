@@ -68,3 +68,4 @@ https://ethercalc.net/30dnmxfbkh92
 
 * https://freespeakerplans.com/kunena/44-roots-culture/21478-modified-mini-scooper-18-on-a-bike
 * https://abassodyssey.com/sound-system/
+* https://www.facebook.com/groups/bassaz/
