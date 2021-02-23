@@ -64,6 +64,4 @@ https://ethercalc.net/30dnmxfbkh92
 * https://twitter.com/mr_ligi/status/1309039599914713088
 * https://twitter.com/mr_ligi/status/1308865605429329920
 
-## links
-
-* SoundIdeaAndLinks
+more raw stuff here: [SoundIdeaAndLinks](SoundIdeaAndLinks)
