@@ -63,5 +63,6 @@ https://ethercalc.net/30dnmxfbkh92
 * https://twitter.com/mr_ligi/status/1309109435005108225
 * https://twitter.com/mr_ligi/status/1309039599914713088
 * https://twitter.com/mr_ligi/status/1308865605429329920
+* https://twitter.com/cargoshuttle/status/1338940909820538889
 
 more raw stuff here: [SoundIdeaAndLinks](SoundIdeaAndLinks)
