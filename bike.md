@@ -6,6 +6,13 @@ disk breakes:
  - tektro
  - rear 180mm 6holes
 
+bottom bracket
+ - neco B920AL
+ - 122,5mm 
+
+ - before: Shimano BB-UN300 Innenlager - BSA 73mm - JIS 4-Kant
+
+links:
 
 * https://ligi.de/bike
 * https://www.werkstatt-lastenrad.de/index.php?title=Berliner_Lastenrad-Netzwerk
