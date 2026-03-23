@@ -1,6 +1,7 @@
 wheels:
  - front 20x2.15
  - rear 24x2.15 
+  - MUXS 3k 6-T
 
 disk breakes:
  - tektro
